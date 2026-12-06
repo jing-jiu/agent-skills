@@ -7,7 +7,7 @@
 | 技能名称 | 当前版本 | 核心能力简介 |
 | :--- | :---: | :--- |
 | [`video-clone-transfer`](./skills/video-clone-transfer/SKILL.md) | **v3.4** | 基于 Remotion 的 1:1 复刻、风格迁移与 60fps 代码驱动硬核科普/MV 制作流水线：融合双镜头（交互调试沙盒 × 无框 3B1B × Apple Motion）、三档手绘生长原语、两阶段配音省费工作流、`faster-whisper` 零漂移字级对齐、Freesound 真实 CC0 音效采源与暖纸 3D 纸艺封面规范。 |
-| [`visual-poetry-shorts`](./skills/visual-poetry-shorts/SKILL.md) | **v1.1** | 面向抖音/小红书的 10–15 秒 3:4 竖屏（1080×1440, 60fps）极简视觉诗短视频工作流：提炼「单一纯色底 × 单一强意象 × 空间文字物理交互（3D 遮挡/落花铺满/水波折射）× 三幕风势弧线」四条法则，内置无噪点 Blender 3.4 Cycles 3D 与 Python PIL/NumPy 2D 光学双引擎、48kHz 程序化拟音与柔音钢琴配乐脚本，以及 12 帧接触表验收闭环。 |
+| [`visual-poetry-shorts`](./skills/visual-poetry-shorts/SKILL.md) | **v2.0** | 面向抖音/小红书的 10–15 秒 3:4 竖屏（1080×1440, 60fps）极简视觉诗短视频工作流：提炼「单一纯色底 × 单一强意象 × 空间文字物理交互（3D 遮挡/落花铺满/水波折射）× 三幕风势弧线」四条法则，内置无噪点 Blender 3.4 Cycles 3D 与 Python PIL/NumPy 2D 光学双引擎、48kHz 程序化拟音与柔音钢琴配乐脚本，以及 12 帧接触表验收闭环。 |
 
 ## 目录结构
 
@@ -33,7 +33,7 @@ agent-skills/
     │       ├── gen_parchment_bg.py
     │       └── matte_sprites.py
     └── visual-poetry-shorts/
-        ├── SKILL.md                      # 极简视觉诗短视频主规范（v1.1，含出片前真实感强制自检）
+        ├── SKILL.md                      # 极简视觉诗短视频主规范（v2.0，沉淀5条爆款基因、真3D物理代码模板与7项自检红线）
         ├── references/                   # 四条视觉语法、配色/发布文案与双引擎规范
         │   ├── visual_grammar.md
         │   └── dual_engine_patterns.md

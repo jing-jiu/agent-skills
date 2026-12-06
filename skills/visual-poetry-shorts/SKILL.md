@@ -1,99 +1,79 @@
 ---
 name: visual-poetry-shorts
-description: Produce 10 to 15 second 3:4 vertical minimalist visual-poetry short films (1080x1440, 60fps) for Douyin and Xiaohongshu using headless Blender 3D Cycles (zero-noise Toon/Emission shading and real optical DoF) or Python PIL/NumPy 2D optical physics, paired with procedural 48kHz Foley and felt-piano soundtracks, enforced by a mandatory pre-delivery realism self-review gate. Use whenever the user asks to create or replicate minimalist healing aesthetics, Klein Blue sky shorts, pure white studio wind/flower films, spatial text physics (3D occlusion, floor coverage, water-ripple refraction), paper cranes or floating motif shorts, or Douyin/Xiaohongshu visual poetry videos (极简视觉诗、克莱因蓝短视频、治愈系美学动画、空间文字交互、水波折射文字、风吹落花、纸鹤乘风、抖音极简浪漫短片、复刻爱核桃的松鼠风格).
+description: Produce 10 to 15 second 3:4 vertical minimalist visual-poetry short films (1080x1440, 30fps or 60fps) for Douyin and Xiaohongshu using true 3D Blender Cycles (cantilever wind deformation, travelling gust physics, native shutter motion blur, optical DoF, and zero-noise Emission/Toon shading), paired with 48kHz procedural Foley and felt-piano soundtracks, enforced by a mandatory 7-point realism self-review gate. Use whenever the user asks to create or replicate minimalist healing aesthetics, Klein Blue or summer cerulean sky shorts, twilight lavender dandelion films, pure white studio wind/flower films, spatial text physics (3D occlusion, wake turbulence, floor coverage, water-ripple refraction), paper cranes or paper planes shorts, or Douyin/Xiaohongshu visual poetry videos (极简视觉诗、克莱因蓝短视频、治愈系美学动画、空间文字交互、水波折射文字、风吹落花、纸鹤乘风、蒲公英、晴空纸飞机、抖音极简浪漫短片、复刻爱核桃的松鼠风格).
 ---
-# Visual Poetry Shorts
+# Visual Poetry Shorts (v2.0)
 
-Produce 10 to 15 second 3:4 vertical (`1080x1440`, `60fps`) minimalist visual-poetry short films with zero voiceover, spatial text that physically interacts with the scene, custom 48kHz procedural Foley and felt-piano soundtracks, and a mandatory visual realism self-review before any delivery.
+Produce 10 to 15 second 3:4 vertical (`1080x1440`, `30fps` or `60fps`) minimalist visual-poetry short films built on true 3D Blender Cycles physical realism, non-uniform travelling wind gusts, spatial text interaction, and a strict 7-point self-review gate.
 
 ## When to Use
 
-- The user wants an original minimalist visual-poetry short film for Douyin or Xiaohongshu (Klein Blue sky, pure white studio, twilight minimalism).
-- The user wants to replicate or adapt a 10 to 15 second atmospheric visual-art short (for example, floating umbrellas, wind-blown blossoms opening glass doors, falling petals refracting text on invisible water, or origami cranes catching the wind).
-- The user wants a short film built around physical text interaction (3D occlusion, particle coverage, or optical water-ripple refraction) rather than spoken narration or UI cards.
+- The user wants an original minimalist visual-poetry short film for Douyin or Xiaohongshu (Klein Blue sky, summer cerulean sky, twilight lavender dusk, pure white studio).
+- The user wants to replicate or adapt a 10 to 15 second atmospheric visual-art short (floating umbrellas, wind-blown blossoms opening glass doors, falling petals refracting text on water, origami cranes, blowing dandelions, paper planes).
+- The user wants a film centered on physical text interaction (3D depth occlusion, wake-turbulence rippling, floor coverage, or water-ripple refraction) without voiceover or UI cards.
 - Do not use this skill for long-form Remotion explainers, code sandboxes, or voiceover-synced MVs; route those to `video-clone-transfer`.
 
-## Core Aesthetic Formula
+## The 5 Core DNA Laws (What Makes This Genre Work)
 
-Every film in this genre relies on four disciplined constraints (see `references/visual_grammar.md` for palettes, typography, and pacing tables):
+Every winning film in this genre obeys all five laws (detailed palettes, hooks, and failure anti-patterns live in `references/visual_grammar.md`):
 
-1. **Pure Single-Color Backdrop**: Use one uninterrupted atmospheric field such as Klein Blue (`#163BDE` vertical gradient), Pure Studio White (`#FFFFFF`), or Twilight Lavender with subtle cloud/grain depth so motion and negative space carry the entire frame.
-2. **Single Iconic Motif**: Commit to one clean visual subject (upside-down umbrellas, origami cranes, dandelions, falling blossoms, glass doors) rather than cluttering the stage with multiple props.
-3. **Spatial Text Physical Interaction**: Never paste flat subtitles over the video. Place one delicate centered typewriter line inside the world so the scene physically touches it via one of three modes: 3D depth occlusion, floor particle coverage, or radial water-ripple refraction.
-4. **Three-Act Wind/Water Arc (11s Default)**:
-   - **Act 1 (0.0s to 1.5s)**: Minimal stillness plus tactile Foley onset (paper fold, door creak, distant wind, first ripple).
-   - **Act 2 (1.5s to 8.5s)**: Gust or wave bloom with multi-depth motion, wind ribbons or ripples, and soft felt-piano arpeggio.
-   - **Act 3 (8.5s to 11.0s)**: Graceful clearing that leaves one quiet hero element hovering or resting beside the text.
+1. **High-Purity Single-Color Canvas x Crisp White Silhouette**: Use one clean, breathable, high-clarity color field (Klein Blue, Summer Cerulean, Twilight Lavender, Pure White) paired with a crisp white or luminous hero silhouette for instant 0.1-second graphic pop. Avoid dark muddy scenes cluttered with noisy background bokeh orbs.
+2. **1-to-Many Swarm Scale With Breathing Room**: Build scale contrast from 1 hero to a swarm and back to calm, while preserving generous open negative space (for example, 4 to 8 paper planes visible simultaneously out of ~19 total, never 56 clogging the sky).
+3. **Non-Uniform Travelling Wind-Gust Physics**: Drive motion with visceral, asymmetric gusts (`slow calm glide -> sudden 2.5x to 3x gust surge, climb, and bank with Cycles shutter motion blur -> buoyant deceleration and elastic recovery`). Never use uniform conveyor-belt speeds or flat constant gravity.
+4. **One Signature Kinetic Hook**: Never settle for objects simply floating left to right. Include one memorable spatial or physical twist: real-time 3D mid-air origami folding, windward-bald vs. leeward-tuft stripping, a 360-degree vertical loop-the-loop with a 1px white slipstream arc, or text letters rippling in the wake turbulence.
+5. **Natural Continuous Finale (No Artificial UFO Hover)**: Keep wind direction and physics honest all the way to the final frame. Never magnetically snap a final seed or plane to dead center and freeze it in mid-air, and never leave a lone seed sticking straight up on a bald stem for 3 seconds.
 
 ## Workflow
 
-### Step 1: Forensic Extraction (Replication) or Concept Sheet (Original)
+### Step 1: Concept Pitch & User Sign-Off (Before Coding)
 
-- **If replicating a reference video**: Inspect metadata with `ffprobe`, extract dense frames (`2 fps` or single-frame tracking for fast counter-flow motion), and inspect via `view_file` before writing any render code. Never guess motion direction or depth layering from sparse frames.
-- **If designing an original piece**: Lock four parameters before coding: backdrop mood, single motif, text line plus physical interaction mode, and 3-act timing.
+- **If replicating a reference video**: Inspect metadata with `ffprobe`, extract dense frames (`2 fps` or consecutive single frames around wind reversals), and inspect via `view_file` before coding.
+- **If designing an original piece**: Pitch the single-color palette, iconic motif, signature kinetic hook, spatial text interaction, and 3-act wind timing in text first. Wait for user confirmation before writing render scripts.
 
-### Step 2: Select the Render Engine
+### Step 2: Engine Selection (True 3D Blender Cycles Default)
 
-Choose one primary engine based on the physics and realism required (full code patterns live in `references/dual_engine_patterns.md`):
+Full production code patterns live in `references/dual_engine_patterns.md`:
 
-- **Engine A - Headless Blender 3.4 Cycles (Default for 3D Geometry and Organic Botanicals)**: Use for origami folding, 3D flocks, dandelions, glass doors, suspended objects, wind ribbons, and true perspective depth occlusion. Build real 3D meshes with 3-axis tumbling and real camera Depth of Field (`use_dof = True`) so foreground elements blur optically instead of looking like flat pasted stickers. Pair `ShaderNodeEmission` + `ShaderNodeLayerWeight` / `ShaderNodeNewGeometry` (`samples = 2-8`, `use_denoising = False`) for noise-free CPU rendering even when `OPENIMAGEDENOISE` is absent.
-- **Engine B - Python PIL + NumPy 60fps (Escape Hatch for 2D Optical Physics)**: Use only when the hero effect is genuine per-pixel 2D refraction (radial water ripples, raindrop convex-lens refraction on misted glass) or ultra-dense 1,500 to 2,500 fine petals where 2D math beats ray tracing. Never use a single repeated 2D stamp sprite to fake 3D tumbling botanical subjects.
+- **Engine A - Headless Blender 3.4 Cycles (Default for 95% of Films)**: Always use true 3D Blender Cycles for organic botanicals (dandelions, flowers), origami (cranes, paper planes, book pages), glass/water droplets (`IOR 1.333`), and 3D wind ribbons. Pair `ShaderNodeEmission` + `ShaderNodeNewGeometry` / `ShaderNodeLayerWeight` (`samples = 3-5`, `use_denoising = False`) with real 85mm camera Depth of Field (`use_dof = True`) and native Cycles 3D Motion Blur (`use_motion_blur = True`).
+- **Engine B - Python PIL + NumPy (Strict Escape Hatch Only)**: Use ONLY when the core effect is genuine per-pixel 2D water-ripple UV refraction or 1,500+ tiny blossoms where 2D math beats ray tracing. Never use 2D PIL sprites or fake 2D ellipses to approximate 3D tumbling botanicals or macro droplets.
 
-### Step 3: Synthesize the 48kHz Three-Act Soundtrack
+### Step 3: Mandatory 4-Frame Preview & 7-Point Self-Review Gate
 
-Generate a matching stereo 48kHz WAV track timed to the exact Act 1 / Act 2 / Act 3 cues using `scripts/synth_ambient_audio.py`:
+Never render all 330 or 660 frames blind. First render 4 decisive moments (opening calm, peak gust/hook, mid-transition, finale) into a 2x2 grid (`review4.png`) and inspect it ruthlessly via `view_file`:
 
-```bash
-python3 scripts/synth_ambient_audio.py \
-  --mode paper \
-  --duration 11.0 \
-  --out work/soundtrack.wav
-```
+1. **Anti-Fake / Anti-Sticker Check**: Do repeating elements tumble in true 3D with varied silhouettes and optical DoF, or do they look like copy-pasted 2D stickers?
+2. **Real Wind Deformation**: Do stems bend as a rooted multi-segment cantilever arc (never a stiff bottom-hinged stick), and do still-attached petals/seeds comb downwind instead of staying rigid like a plastic hedgehog?
+3. **Visual Mass Conservation**: If a second gust clears remaining elements, does the visible clump count match what flies away (no compressed-sliver "magic multiplication" illusion)?
+4. **Breathing Room & Graphic Pop**: Is the backdrop clean, silky (stretched cirrus wisps, zero square-grid blobby noise), and uncluttered with generous negative space?
+5. **Non-Uniform Gust Dynamics**: Can you literally feel the velocity contrast between calm glide (sharp) and peak gust (steep bank + native Cycles shutter motion blur + 1px wind ribbon)?
+6. **Spatial Text Interaction**: Is the centered typewriter text crisp, restrained, and unmistakably occluded, covered, or physically disturbed by the motif?
+7. **Natural Continuous Finale**: Does the closing act obey the same real wind physics and mood as Acts 1 and 2, with zero artificial hovering or awkward lingering?
 
-Supported modes are `paper` (origami fold Foley + wind + Dmaj9 felt piano), `wind` (door/gust swell + soft chimes + piano), and `water` (water drops + breeze + sparse harmonic piano).
+**Hard Rule**: Fix every single failed check and re-render `review4.png` BEFORE showing the preview to the user. Only proceed to full rendering once the user approves the 4-frame look.
 
-### Step 4: Mandatory Visual Realism Self-Review Gate (Before Full Render)
+### Step 4: Synthesize Synced 48kHz Audio & Full Render in `/tmp`
 
-Never render all 660 frames blind, and never deliver a video without passing a strict **critical self-review** first. Render 4 to 12 key frames across all three acts, stitch them via `scripts/build_audit_sheet.py`, and inspect them with `view_file`:
-
-```bash
-python3 scripts/build_audit_sheet.py \
-  --frames-dir work/frames \
-  --fps 60 \
-  --out work/preflight_12.png
-```
-
-Grade the preview ruthlessly as a real Douyin viewer across five hard criteria:
-
-1. **Anti-Fake / Anti-Sticker Check**: Do repeating elements (seeds, petals, cranes) show genuine 3D angle variation and optical depth-of-field, or do they look like the same 2D clip-art stamp copy-pasted across the frame?
-2. **Material & Silhouette Fidelity**: Do organic stems, paper folds, or water surfaces have realistic tapering, backlit rim translucency, or shaded facet contrast instead of stiff MS-Paint vector lines?
-3. **Atmospheric Depth**: Does the backdrop feel alive (subtle dusk clouds, Mist depth haze, Fog Glow halation, fine 35mm film grain) rather than a flat mathematical PPT gradient?
-4. **Spatial Text Interaction**: Is the text crisp, restrained, and unmistakably occluded, covered, or optically refracted by the motif?
-5. **Motion Arc & Composition**: Does the frame balance negative space cleanly across Act 1, Act 2 peak, and the solo Act 3 finale without clipping or dead empty gaps?
-
-**Hard Rule**: If ANY of the five checks feels fake, stiff, or underwhelming, STOP and fix the geometry, shader, lighting, or engine choice right away, then re-render the review grid until you would genuinely post it yourself. Do not ship a mediocre first pass just because it rendered without errors.
-
-### Step 5: Chunked 60fps Render, Mux, and Mandatory Final Self-Review
-
-- **Chunked Resume-Safe Rendering**: Always skip existing `f_XXXX.jpg` frames in the render script and batch CPU Blender renders in chunks of `<= 175` frames so each shell invocation finishes safely under the 10-minute command timeout.
-- **Final H.264 + AAC Mux**:
+- **Soundtrack**: Synthesize a 48kHz stereo 3-act WAV synced directly to the exact gust peak timestamps (e.g., `scripts/synth_ambient_audio.py` or a bespoke script with left-to-right stereo pan sweeps, low wind rumble, crisp Foley, and warm felt-piano chords).
+- **Disk-Safe Chunked Rendering**: Render intermediate JPG frames into `/tmp/<project>_frames` (never filling the workspace disk) and skip existing frames so batches of `<= 110` frames stay safely under the 10-minute command timeout.
+- **Encode Final MP4** to workspace output:
 
 ```bash
-ffmpeg -y -framerate 60 -i work/frames/f_%04d.jpg \
+ffmpeg -y -framerate 30 -i /tmp/<project>_frames/f_%04d.jpg \
   -i work/soundtrack.wav \
   -c:v libx264 -preset medium -crf 17 -pix_fmt yuv420p \
   -c:a aac -b:a 192k -ar 48000 \
   -shortest -movflags +faststart \
-  output/final_60fps.mp4
+  output/final_30fps.mp4
 ```
 
-- **Mandatory Pre-Delivery Final Review**: Verify duration, resolution (`1080x1440`), frame rate (`60/1`), and audio stream with `ffprobe`. Extract a 12-frame final audit sheet directly from the encoded MP4 (`scripts/build_audit_sheet.py --video output/final_60fps.mp4 --out work/final_audit_12.png`, or `--ref` + `--clone` for replications) and inspect it via `view_file` against the same five realism criteria before presenting the MP4 with `google:show_file`.
-- **Publishing Copy**: Pair the delivered video with minimalist Douyin/Xiaohongshu title options and 4 to 5 focused hashtags from `references/visual_grammar.md` when requested.
+### Step 5: Mandatory 12-Frame Final Self-Review & Delivery
+
+Verify resolution (`1080x1440`), duration, frame rate, and 48kHz stereo audio via `ffprobe`. Extract a 12-frame audit sheet directly from the final MP4 via `scripts/build_audit_sheet.py` and inspect it via `view_file` against all 7 checks before presenting the MP4 with `google:show_file`. Pair the delivery with 3 minimalist Douyin captions, 4 to 5 focused hashtags, and a recommended cover-frame timestamp.
 
 ## Gotchas
 
-- **Blender `OPENIMAGEDENOISE` missing on Debian builds**: Setting `scene.cycles.denoiser = 'OPENIMAGEDENOISE'` throws a `TypeError`. Keep `scene.cycles.use_denoising = False` and rely on pure Emission + LayerWeight/Normal shading for instant noise-free output.
-- **Parent `hide_render` does not hide child meshes in Blender**: Setting `empty.hide_render = True` leaves child meshes visible in the render. Always toggle `hide_render` directly on each mesh or curve object.
-- **2D stamp repetition makes organic scenes look fake**: Never copy-paste one flat 2D sprite 150 times for botanical subjects like dandelions; use true 3D instanced geometry in Blender with 3-axis tumbling and real camera DoF.
-- **Flat pure-white geometry loses silhouette against bright skies**: Tint shaded origami or petal facets with a cool sky-matched shadow tone (for example `(0.58, 0.72, 0.98)` against Klein Blue) so 3D folds stay razor-sharp.
-- **Sparse 10-frame sampling hides counter-flow reversals**: When replicating fast wind or wave scenes, inspect consecutive single frames around wind-up moments to catch direction reversals and near/far counter-flow layers.
+- **Cycles Motion Blur silently fails without keyframes**: Setting `obj.location` per frame without `keyframe_insert` produces zero motion blur. Always clear old animation data and insert keyframes at `f-1`, `f`, and `f+1` on camera, stem segments, head, and motifs before calling `scene.frame_set(f)`.
+- **Blender `OPENIMAGEDENOISE` missing on Debian builds**: Keep `scene.cycles.use_denoising = False` and use Emission + Normal/LayerWeight shaders for instant noise-free frames.
+- **Parent `hide_render` does not hide child meshes**: Always toggle `hide_render` directly on each mesh or curve object.
+- **Branch ordering for delayed off-screen actors**: Check special off-screen entrance roles (`if role == "dusk_drifter":`) BEFORE `if dt < 0.0:`, or they will briefly sit attached on the hero object and teleport.
+- **Negative `dt` fractional powers crash Python**: Always guard `max(0.0, dt) ** 1.35` when evaluating `f-1` keyframes near `t0`.
